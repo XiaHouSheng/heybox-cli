@@ -1,0 +1,5 @@
+2026-05-20 13:35:14,150 - INFO - Log.logger - HeyBoxBot - version 1.0.0
+2026-05-20 13:35:14,151 - INFO - Utils.check - 环境变量检查通过
+2026-05-20 13:35:14,152 - INFO - Event.dispatcher - 注册事件: other -> handle
+2026-05-20 13:35:14,153 - INFO - Event.dispatcher - 注册事件: at -> deepseek_reply
+2026-05-20 13:35:14,153 - INFO - addons - 加载插件 AI回复助手 成功

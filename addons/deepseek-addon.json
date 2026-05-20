@@ -1,0 +1,21 @@
+{
+    "name": "AI回复助手",
+    "event": "at",
+    "filter": [
+        {
+            "name": "white_list",
+            "args": [
+                62856277
+            ]
+        }
+    ],
+    "handle": {
+        "name": "deepseek_reply",
+        "args": {
+            "base_url":"https://api.deepseek.com",
+            "key_env":"DEEPSEEK_API_KEY",
+            "model":"deepseek-v4-flash",
+            "prompt":"我开发了一个小黑盒助手，你是其中的一个AI回复插件，你的任务是根据用户的问题，生成符合要求的回复。具体的回复构建器会传入两组数据，一个是用户的问题。一个是当前文章的结构化json内容。根据用户的问题和文章的内容，生成符合要求的回复。限制字数100字以内"
+        }
+    }   
+}
